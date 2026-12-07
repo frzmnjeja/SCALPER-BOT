@@ -1,0 +1,66 @@
+{
+  "XAUUSD": {
+    "symbol": "XAUUSD",
+    "features": [
+      "adx",
+      "er",
+      "atr_ratio",
+      "h1_adx",
+      "h1_er",
+      "body_ratio",
+      "ema_dist_atr",
+      "di_spread",
+      "h1_di_spread",
+      "london_ny",
+      "is_range",
+      "is_breakout"
+    ],
+    "weights_raw": [
+      -0.02866847,
+      0.04686475,
+      -0.06206221,
+      -0.00789148,
+      0.35570133,
+      -0.18233262,
+      0.06565753,
+      -0.01019263,
+      0.0014455,
+      0.76593201,
+      0.0,
+      -0.01494928
+    ],
+    "bias_raw": -0.13774375
+  },
+  "USDJPY": {
+    "symbol": "USDJPY",
+    "features": [
+      "adx",
+      "er",
+      "atr_ratio",
+      "h1_adx",
+      "h1_er",
+      "body_ratio",
+      "ema_dist_atr",
+      "di_spread",
+      "h1_di_spread",
+      "london_ny",
+      "is_range",
+      "is_breakout"
+    ],
+    "weights_raw": [
+      0.0041198,
+      -0.18158132,
+      1.63299988,
+      0.01031609,
+      0.17914881,
+      -0.85471798,
+      -0.09957194,
+      0.0028438,
+      -0.00499988,
+      -3.194e-05,
+      0.40867515,
+      -0.24005663
+    ],
+    "bias_raw": -2.42847584
+  }
+}

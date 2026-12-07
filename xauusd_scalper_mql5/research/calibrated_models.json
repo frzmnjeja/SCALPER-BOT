@@ -1,0 +1,101 @@
+{
+  "XAUUSD_rng": {
+    "symbol": "XAUUSD",
+    "allow_range": true,
+    "features": [
+      "adx",
+      "er",
+      "atr_ratio",
+      "h1_adx",
+      "h1_er",
+      "body_ratio",
+      "ema_dist_atr",
+      "di_spread",
+      "h1_di_spread",
+      "london_ny",
+      "is_range",
+      "is_breakout"
+    ],
+    "weights_raw": [
+      -0.01003874,
+      1.34184985,
+      0.02376642,
+      0.0011232,
+      -1.01355762,
+      -0.7448819,
+      -0.07323046,
+      -0.00821767,
+      -6.35e-06,
+      0.34925627,
+      -0.9362295,
+      -0.29118529
+    ],
+    "bias_raw": 1.16224742
+  },
+  "USDJPY_rng": {
+    "symbol": "USDJPY",
+    "allow_range": true,
+    "features": [
+      "adx",
+      "er",
+      "atr_ratio",
+      "h1_adx",
+      "h1_er",
+      "body_ratio",
+      "ema_dist_atr",
+      "di_spread",
+      "h1_di_spread",
+      "london_ny",
+      "is_range",
+      "is_breakout"
+    ],
+    "weights_raw": [
+      0.00282804,
+      -0.56953717,
+      1.75331655,
+      0.00945303,
+      0.7142854,
+      0.56797579,
+      -0.10115148,
+      0.00770116,
+      -0.01307826,
+      -0.07568553,
+      1.13069014,
+      0.2435506
+    ],
+    "bias_raw": -2.76117005
+  },
+  "USDJPY_norng": {
+    "symbol": "USDJPY",
+    "allow_range": false,
+    "features": [
+      "adx",
+      "er",
+      "atr_ratio",
+      "h1_adx",
+      "h1_er",
+      "body_ratio",
+      "ema_dist_atr",
+      "di_spread",
+      "h1_di_spread",
+      "london_ny",
+      "is_range",
+      "is_breakout"
+    ],
+    "weights_raw": [
+      0.00285641,
+      -0.84829693,
+      1.77094068,
+      0.00493369,
+      0.70591605,
+      0.95963559,
+      -0.09819818,
+      0.0104569,
+      -0.00593783,
+      -0.37661894,
+      0.0,
+      0.28216703
+    ],
+    "bias_raw": -2.858316
+  }
+}
